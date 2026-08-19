@@ -43,4 +43,4 @@ https://sigmadoc.cloudpub.ru/
 Демо проект:  
 https://sigmadoc.cloudpub.ru/planka/index.html
 
-Ваши отзывы и предложения можно отправлять здесь в обсуждениях или Telegram канале проекта @sigmadoc
+Ваши отзывы и предложения можно отправлять здесь в [обсуждениях](https://github.com/telyakov/SigmaDoc/discussions) или Telegram канале проекта @sigmadoc
